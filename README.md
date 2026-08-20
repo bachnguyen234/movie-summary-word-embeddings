@@ -52,7 +52,7 @@ The project uses a preprocessed subset of the **CMU Movie Summary Corpus**, cont
 ## Repository Structure
 
 ```text
-├── *.ipynb                         # Analysis notebook
+├── movie_summary_word_embeddings.ipynb                         # Analysis notebook
 ├── movieSummariesSampleTop10Genres.csv
 ├── plotSummarySampleTop10Genres.txt
 └── README.md
